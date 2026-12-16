@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>María Zaida Díaz Toldos · Senior Product Owner</title>
+<meta name="description" content="Senior Product Owner and IT Project Manager with 15+ years of experience in digital product for travel and retail.">
+<link rel="alternate" hreflang="es" href="../">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf8f4; --surface:#ffffff; --text:#2a2a26; --muted:#6b6b63;
+    --line:#e4dfd5; --accent:#4a6b57; --accent-soft:#e8efe9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#161815; --surface:#1d201c; --text:#ecebe6; --muted:#9a9a90;
+      --line:#2e322c; --accent:#8fb49c; --accent-soft:#232b25; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:'Inter',system-ui,sans-serif;line-height:1.65;font-size:16px;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.2;margin:0}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  header.hero{padding:96px 0 56px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:18px}
+  h1{font-size:clamp(2.3rem,6vw,3.5rem);letter-spacing:-.01em}
+  .role{font-family:'Fraunces',serif;font-size:1.25rem;color:var(--muted);margin:14px 0 28px}
+  .links{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:10px 20px;border:1px solid var(--line);border-radius:999px;
+    color:var(--text);font-size:.92rem;background:var(--surface);transition:.2s}
+  .btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+  .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn.primary:hover{opacity:.9;color:#fff}
+
+  nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:26px;overflow-x:auto;padding-top:14px;padding-bottom:14px}
+  nav a{color:var(--muted);font-size:.9rem;white-space:nowrap}
+  nav a:hover{color:var(--accent);text-decoration:none}
+
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:none}
+  h2{font-size:1.9rem;margin-bottom:32px}
+  .about p{margin:0 0 18px;color:var(--text)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:36px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .stat b{display:block;font-family:'Fraunces',serif;font-size:1.9rem;font-weight:500;color:var(--accent)}
+  .stat span{font-size:.85rem;color:var(--muted)}
+
+  .timeline{position:relative;padding-left:28px}
+  .timeline::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line)}
+  .job{position:relative;margin-bottom:44px}
+  .job:last-child{margin-bottom:0}
+  .job::before{content:"";position:absolute;left:-28px;top:9px;width:11px;height:11px;border-radius:50%;
+    background:var(--bg);border:2px solid var(--accent)}
+  .job .when{font-size:.82rem;letter-spacing:.06em;color:var(--accent);font-weight:600}
+  .job h3{font-size:1.35rem;margin:4px 0 2px}
+  .job .company{color:var(--muted);margin-bottom:12px}
+  .job .ctx{font-size:.95rem;color:var(--muted);margin:0 0 10px}
+  .job ul{margin:0;padding-left:18px}
+  .job li{margin-bottom:6px;font-size:.96rem}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .tag{font-size:.8rem;background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{font-size:1.05rem;margin-bottom:12px}
+  .card p{margin:0;font-size:.93rem;color:var(--muted)}
+
+  .skill{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+  .skill:last-child{border-bottom:none}
+  .dots{display:flex;gap:5px}
+  .dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+  .dots i.on{background:var(--accent)}
+  .legend{font-size:.82rem;color:var(--muted);margin-top:22px}
+
+  .edu li{margin-bottom:14px;list-style:none}
+  .edu{padding:0;margin:0}
+  .edu b{font-weight:600}
+  .edu span{color:var(--muted);font-size:.92rem}
+
+  footer{padding:48px 0 64px;text-align:center;color:var(--muted);font-size:.88rem}
+
+  @media (max-width:560px){ header.hero{padding-top:64px} section{padding:52px 0} }
+  @media print{ nav,.links{display:none} body{background:#fff;color:#000} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Madrid, Spain</div>
+    <h1>María Zaida Díaz Toldos</h1>
+    <p class="role">Senior Product Owner &amp; IT Project Manager · Digital strategy and change management</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:zaidadiaztoldos@gmail.com">Get in touch</a>
+      <a class="btn" href="https://linkedin.com/in/zaidadiaztoldos" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#sobre-mi">About</a>
+    <a href="#experiencia">Experience</a>
+    <a href="#competencias">Skills</a>
+    <a href="#herramientas">Tools</a>
+    <a href="#formacion">Education</a>
+    <a href="../" hreflang="es" lang="es" style="margin-left:auto">ES</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="sobre-mi" class="about">
+    <h2>About me</h2>
+    <p>I am a Senior Product Owner and IT Project Manager with over 15 years of experience in digital product for the travel and retail sectors, specialising in B2B/B2C platforms, corporate portals and BackOffice systems. I stand out for my ability to turn complex business requirements into functional specifications, user stories and acceptance criteria, and for an orderly approach to managing backlogs, prioritising and defining forward-looking roadmaps and MVPs.</p>
+    <p>I have worked across the full product cycle, from discovery to launch, coordinating UX/UI, engineering and QA teams in agile environments. My experience is multicultural, with clients and teams in Spain, Japan, Canada, Portugal and Chile. I am currently specialising in Product Management with applied AI.</p>
+    <div class="stats">
+      <div class="stat"><b>15+</b><span>years in digital product</span></div>
+      <div class="stat"><b>6</b><span>companies</span></div>
+      <div class="stat"><b>10+</b><span>international clients</span></div>
+      <div class="stat"><b>2</b><span>sectors: travel and retail</span></div>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <h2>Professional experience</h2>
+    <div class="timeline">
+
+      <article class="job">
+        <div class="when">Dec 2026 – present</div>
+        <h3>CEO · Management and expansion</h3>
+        <div class="company"><a href="https://amasarte.es" target="_blank" rel="noopener">Amasarte</a> · Ceramic arts centre</div>
+        <p class="ctx">Joined the leadership of a ceramics centre offering monthly classes and weekend workshops, with the goal of growing the business.</p>
+        <ul>
+          <li>Design of the initial action plan and the expansion roadmap.</li>
+          <li>New, more corporate line of events for companies, and stronger weekend workshops and events.</li>
+          <li>Plan to bring in a renowned potter to lend name and prestige to the pottery offering.</li>
+          <li>Brand internationalisation: translating the website into English.</li>
+          <li>Team coordination and diagnostic meetings.</li>
+        </ul>
+        <div class="tags"><span class="tag">Leadership</span><span class="tag">Corporate events</span><span class="tag">Expansion</span><span class="tag">Ceramics</span></div>
+      </article>
+
+      <article class="job">
+        <div class="when">2022 – 2025</div>
+        <h3>Product Owner</h3>
+        <div class="company">Quadrant Technologies (Pangea)</div>
+        <p class="ctx">TravelCloud B2B platform, with requirements from multiple business units.</p>
+        <ul>
+          <li>Functional definition of the platform and alignment of requirements within the product roadmap.</li>
+          <li>Owner of the Product Backlog, with user stories and acceptance criteria.</li>
+          <li>Facilitation of refinement, sprint planning, demos and event storming.</li>
+          <li>Specifications for REST API integrations, information architecture, roles and permissions.</li>
+        </ul>
+        <div class="tags"><span class="tag">B2B</span><span class="tag">Travel</span><span class="tag">API REST</span><span class="tag">Roadmap</span></div>
+      </article>
+
+      <article class="job">
+        <div class="when">2021 – 2022</div>
+        <h3>Project Manager / Product Owner · Retail BackOffice</h3>
+        <div class="company">El Corte Inglés</div>
+        <p class="ctx">Internal BackOffice and operations platforms, with multiple interconnected legacy systems.</p>
+        <ul>
+          <li>Planning and functional definition of critical enhancements.</li>
+          <li>Business stakeholder management: requirements, risks and dependencies between systems.</li>
+          <li>Budget control with PPM tools.</li>
+          <li>Validation of deliverables and team metrics before formal acceptance.</li>
+        </ul>
+        <div class="tags"><span class="tag">Retail</span><span class="tag">BackOffice</span><span class="tag">PPM</span><span class="tag">Stakeholders</span></div>
+      </article>
+
+      <article class="job">
+        <div class="when">2019 – 2021</div>
+        <h3>Senior Management Consultant / PO</h3>
+        <div class="company">Minsait (Indra) · Clients: TAP Portugal, LAN Chile</div>
+        <p class="ctx">Digital consulting and business integration for major tourism and transport accounts.</p>
+        <ul>
+          <li>Functional requirements analysis and business process integration.</li>
+          <li>Translation of complex requirements into detailed specifications and user stories.</li>
+          <li>Backlog management and agile ceremonies, with client demos.</li>
+          <li>Training and change management for key users.</li>
+        </ul>
+        <div class="tags"><span class="tag">Consulting</span><span class="tag">Tourism &amp; transport</span><span class="tag">Change management</span></div>
+      </article>
+
+      <article class="job">
+        <div class="when">2010 – 2019</div>
+        <h3>Product Owner / Functional Analyst</h3>
+        <div class="company">OpenJaw Technologies · Clients: Japan Airlines, Air Canada, Viajes El Corte Inglés, Cocha</div>
+        <p class="ctx">Digital projects for top-tier global clients on the OpenJaw platform.</p>
+        <ul>
+          <li>Definition of the product vision and creation of MVPs.</li>
+          <li>Full agile cycle: discovery, refinement, estimation.</li>
+          <li>Functional support to frontend and backend development teams.</li>
+          <li>Quality control of final releases.</li>
+        </ul>
+        <div class="tags"><span class="tag">MVP</span><span class="tag">Discovery</span><span class="tag">Airlines</span><span class="tag">International</span></div>
+      </article>
+
+      <article class="job">
+        <div class="when">2007 – 2010</div>
+        <h3>eCommerce &amp; Portals Project Lead</h3>
+        <div class="company">Marsans.com · Viajes Crisol, Mundo Viaje</div>
+        <p class="ctx">Digital transformation of the group's portals, with high-traffic transactional platforms.</p>
+        <ul>
+          <li>Renewal of corporate digital platforms.</li>
+          <li>Rollout of new internal tools for the group's brands.</li>
+          <li>Oversight of navigation flows and user experience.</li>
+          <li>Management of production incidents.</li>
+        </ul>
+        <div class="tags"><span class="tag">eCommerce</span><span class="tag">UX/UI</span><span class="tag">Portals</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="competencias">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Product management</h3><p>Roadmap, backlog prioritisation (MoSCoW, ROI), user stories, acceptance criteria, use cases, MVP and User Story Mapping.</p></div>
+      <div class="card"><h3>Cross-functional collaboration</h3><p>Scrum and Kanban, dependency and risk management, UX/UI flows, collaboration with QA and UAT.</p></div>
+      <div class="card"><h3>Functional architecture</h3><p>Modern web architectures, integrations, roles and permissions, SharePoint Online and relational databases.</p></div>
+      <div class="card"><h3>People and change</h3><p>Stakeholder management, training for key users, active listening and team support (trained in Gestalt therapy and therapeutic photography).</p></div>
+    </div>
+  </section>
+
+  <section id="herramientas">
+    <h2>Tools and technologies</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Tools</h3>
+        <div class="skill"><span>Jira</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
+        <div class="skill"><span>Confluence</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
+        <div class="skill"><span>Miro</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div class="skill"><span>Figma</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div class="skill"><span>Notion</span><span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
+      </div>
+      <div class="card">
+        <h3>Technologies</h3>
+        <div class="skill"><span>REST API (integrations)</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div class="skill"><span>SharePoint Online</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div class="skill"><span>MySQL / relational databases</span><span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
+        <div class="skill"><span>React and .NET (functional understanding)</span><span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
+      </div>
+    </div>
+    <p class="legend">1 Beginner · 2 Intermediate · 3 Advanced · 4 Professional · 5 Expert</p>
+    <p class="legend">Languages: Spanish (native) · English B2 (professional / conversational)</p>
+  </section>
+
+  <section id="formacion">
+    <h2>Education</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Academic</h3>
+        <ul class="edu">
+          <li><b>Diploma in Tourism Business and Activities</b><br><span>UNED</span></li>
+          <li><b>Studies in Business Administration and Management</b><br><span>Complutense University of Madrid</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Further training</h3>
+        <ul class="edu">
+          <li><b>Product Management with Applied AI</b><br><span>2026 · in progress</span></li>
+          <li><b>Therapeutic and Participatory Photography</b><br><span>8incompany® | Instituto8 · 2025</span></li>
+          <li><b>Gestalt Therapist</b><br><span>Instituto Madrileño Terapia Gestalt · 2022–2023</span></li>
+          <li><b>Web Analytics</b><br><span>EOI · 2016</span></li>
+          <li><b>Product Owner &amp; Scrum</b><br><span>2014</span></li>
+          <li><b>Innovation and Usability / UX</b><br><span>2013</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Let's talk: <a href="mailto:zaidadiaztoldos@gmail.com">zaidadiaztoldos@gmail.com</a> · <a href="https://linkedin.com/in/zaidadiaztoldos" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p>© <span id="y"></span> María Zaida Díaz Toldos</p>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
