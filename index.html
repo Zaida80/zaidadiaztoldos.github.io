@@ -58,7 +58,12 @@ ul{list-style:none}
 .job p{font-size:.74rem;line-height:1.45}
 /* projects */
 .proj .title{color:var(--accent);margin-bottom:8vh}
-.folders{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;align-items:stretch}
+.folders{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.folder.wide{grid-column:1/-1;min-height:0}
+.folder .bl{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;margin-bottom:20px;font-size:.85rem}
+.folder .bl li{padding-left:14px;position:relative}
+.folder .bl li::before{content:"•";position:absolute;left:0}
+.folder.wide>p{flex:none;font-weight:600;margin-bottom:14px}
 .folder{position:relative;margin-top:26px;padding:34px 22px 22px;background:linear-gradient(180deg,#FFE9B0,#FBD98A);border-radius:0 18px 18px 18px;display:flex;flex-direction:column;min-height:260px;color:var(--ink);transition:transform .25s}
 .folder:hover{transform:translateY(-4px)}
 .folder::before{content:"";position:absolute;left:0;top:-26px;width:46%;height:28px;background:#FFE9B0;border-radius:14px 22px 0 0}
@@ -97,6 +102,7 @@ ul{list-style:none}
 .foot{position:absolute!important;left:5vw;right:5vw;bottom:4vh;display:flex;justify-content:space-between;font-size:.66rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;z-index:2}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
 @media(max-width:1050px){
+ .folders{grid-template-columns:1fr 1fr}
  .tl{grid-template-columns:1fr;gap:14px;padding-left:34px}
  .tl::before{left:7px;right:auto;top:6px;bottom:6px;width:2px;height:auto}
  .job{padding-top:0}.job::before{left:-34px;top:14px}
@@ -104,6 +110,7 @@ ul{list-style:none}
  .job.now .card{background:var(--cream)}
 }
 @media(max-width:700px){
+ .folders{grid-template-columns:1fr}.folder .bl{grid-template-columns:1fr}
  .topbar{grid-template-columns:1fr auto}.topbar .c{display:none}
  .about .cols{grid-template-columns:1fr}
  .sec{padding:13vh 6vw 9vh}
@@ -140,12 +147,12 @@ ul{list-style:none}
 
 <section class="sec exp" id="experiencia">
   <h2 class="title reveal">Experiencia</h2>
-  <div class="tl reveal"><div class="job"><div class="card"><div class="when">2007 – 2010</div><h3>Líder de proyectos eCommerce</h3><div class="co">Marsans.com</div><p>Renovación de portales de Viajes Crisol y Mundo Viaje: herramientas internas, UX e incidencias en plataformas de alto tráfico.</p></div></div><div class="job"><div class="card"><div class="when">2010 – 2019</div><h3>Product Owner / Analista Funcional</h3><div class="co">OpenJaw Technologies</div><p>Visión de producto y MVPs para Japan Airlines, Air Canada, Viajes El Corte Inglés y Cocha. Ciclo ágil completo.</p></div></div><div class="job"><div class="card"><div class="when">2019 – 2021</div><h3>Consultora Senior / PO</h3><div class="co">Minsait (Indra)</div><p>Consultoría digital para TAP Portugal y LAN Chile: análisis funcional, backlog y gestión del cambio con usuarios clave.</p></div></div><div class="job"><div class="card"><div class="when">2021 – 2022</div><h3>Project Manager / PO · Retail BackOffice</h3><div class="co">El Corte Inglés</div><p>Evolutivos críticos de plataformas BackOffice, stakeholders, dependencias entre sistemas legacy y presupuesto.</p></div></div><div class="job"><div class="card"><div class="when">2022 – 2025</div><h3>Product Owner</h3><div class="co">Quadrant Technologies (Pangea)</div><p>Definición funcional de TravelCloud, plataforma B2B: backlog, ceremonias ágiles, API REST, roles y permisos.</p></div></div><div class="job now"><div class="card"><div class="when">Dic 2026 – hoy</div><h3>Directora de Estrategia y Producto</h3><div class="co">Amasarte</div><p>Estrategia y producto de un centro artístico de cerámica: plan de expansión, eventos para empresas, talleres de fin de semana y web en inglés.</p></div></div></div>
+  <div class="tl reveal"><div class="job"><div class="card"><div class="when">2007 – 2010</div><h3>Líder de proyectos eCommerce</h3><div class="co">Marsans.com</div><p>Renovación de portales de Viajes Crisol y Mundo Viaje: herramientas internas, UX e incidencias en plataformas de alto tráfico.</p></div></div><div class="job"><div class="card"><div class="when">2010 – 2019</div><h3>Product Owner / Analista Funcional</h3><div class="co">OpenJaw Technologies</div><p>Visión de producto y MVPs para Japan Airlines, Air Canada, Viajes El Corte Inglés y Cocha. Ciclo ágil completo.</p></div></div><div class="job"><div class="card"><div class="when">2019 – 2021</div><h3>Consultora Senior / PO</h3><div class="co">Minsait (Indra)</div><p>Consultoría digital para TAP Portugal y LAN Chile: análisis funcional, backlog y gestión del cambio con usuarios clave.</p></div></div><div class="job"><div class="card"><div class="when">2021 – 2022</div><h3>Project Manager / PO · Retail BackOffice</h3><div class="co">El Corte Inglés</div><p>Evolutivos críticos de plataformas BackOffice, stakeholders, dependencias entre sistemas legacy y presupuesto.</p></div></div><div class="job"><div class="card"><div class="when">2022 – 2025</div><h3>Product Owner</h3><div class="co">Quadrant Technologies (Pangea)</div><p>Definición funcional de TravelCloud, plataforma B2B: backlog, ceremonias ágiles, API REST, roles y permisos.</p></div></div><div class="job now"><div class="card"><div class="when">Dic 2026 – hoy</div><h3>Directora de Estrategia y Producto</h3><div class="co">Amasarte</div><p>Estrategia, producto y marketing de un centro de cerámica: catálogo de más de 35 talleres, línea para empresas, plan de Navidad 2026, web nueva y reservas online.</p></div></div></div>
 </section>
 
 <section class="sec dusk proj" id="proyectos">
   <h2 class="title reveal">Proyectos</h2>
-  <div class="folders"><div class="folder reveal"><span class="lab">PRODUCTO · B2B · TRAVEL</span><p>Definición funcional de una plataforma B2B de viajes que integra requisitos de varias unidades de negocio, con integraciones vía API REST.</p><div class="nm">TravelCloud<i>↗</i></div></div><div class="folder reveal"><span class="lab">AEROLÍNEAS · MVP · DISCOVERY</span><p>Proyectos digitales para Japan Airlines, Air Canada, Viajes El Corte Inglés y Cocha, de la visión de producto al lanzamiento.</p><div class="nm">OpenJaw<i>↗</i></div></div><div class="folder reveal"><span class="lab">CONSULTORÍA · CAMBIO · TRANSPORTE</span><p>Análisis funcional e integración de procesos para TAP Portugal y LAN Chile, con formación a usuarios clave.</p><div class="nm">Minsait<i>↗</i></div></div><a class="folder reveal" href="https://amasarte.es" target="_blank" rel="noopener"><span class="lab">ESTRATEGIA · PRODUCTO · EXPANSIÓN</span><p>Definición de la estrategia y de la oferta de un centro de cerámica: línea corporativa de eventos, talleres de fin de semana y marca internacional.</p><div class="nm">Amasarte<i>↗</i></div></a></div>
+  <div class="folders"><a class="folder reveal wide" href="https://amasarte.es" target="_blank" rel="noopener"><span class="lab">ESTRATEGIA · PRODUCTO · MARKETING · DIGITAL</span><p>Estrategia y producto de un centro artístico de cerámica.</p><ul class="bl"><li><b>Producto:</b> rediseño del catálogo de más de 35 talleres con fichas e identidad visual unificadas, y nueva línea para empresas (team building y eventos).</li><li><b>Estrategia y marketing:</b> plan de Navidad 2026 en redes y email, calendario editorial y campañas de bonos regalo y descuentos segmentados por canal.</li><li><b>Experiencia de cliente:</b> guía de estilo de comunicación y respuestas automáticas en WhatsApp, Instagram y email.</li><li><b>Digital:</b> proyecto de web nueva con buscador de talleres, mejora del sistema de reservas online y lanzamiento de la página de empresa en LinkedIn.</li><li><b>Gestión:</b> coordinación del equipo y de las reuniones de dirección.</li></ul><div class="nm">Amasarte<i>↗</i></div></a><div class="folder reveal"><span class="lab">PRODUCTO · B2B · TRAVEL</span><p>Definición funcional de una plataforma B2B de viajes que integra requisitos de varias unidades de negocio, con integraciones vía API REST.</p><div class="nm">TravelCloud<i>↗</i></div></div><div class="folder reveal"><span class="lab">AEROLÍNEAS · MVP · DISCOVERY</span><p>Proyectos digitales para Japan Airlines, Air Canada, Viajes El Corte Inglés y Cocha, de la visión de producto al lanzamiento.</p><div class="nm">OpenJaw<i>↗</i></div></div><div class="folder reveal"><span class="lab">CONSULTORÍA · CAMBIO · TRANSPORTE</span><p>Análisis funcional e integración de procesos para TAP Portugal y LAN Chile, con formación a usuarios clave.</p><div class="nm">Minsait<i>↗</i></div></div></div>
 </section>
 
 <section class="sec light" id="toolkit">
